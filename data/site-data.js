@@ -1,5 +1,5 @@
 window.PAPERS_SITE_DATA = {
-  "generatedAt": "2027-01-01T04:52:04.357600+00:00",
+  "generatedAt": "2027-01-02T04:19:34.019331+00:00",
   "description": "每天北京时间 08:00 自动更新，只筛选与 VLA 和 WAM 主问题强相关的 arXiv 新论文。",
   "dateWindowDays": 7,
   "categories": [
@@ -12,12 +12,562 @@ window.PAPERS_SITE_DATA = {
     "vision-language-action",
     "world action model"
   ],
-  "currentDateKey": "20270101",
+  "currentDateKey": "20270102",
   "selectionMethod": "deepseek_vla_wam_rerank",
   "llmEnabled": true,
   "llmProvider": "DeepSeek",
   "modelInfo": "deepseek-v4-pro",
   "archives": [
+    {
+      "dateKey": "20270102",
+      "dateLabel": "2027-01-02",
+      "generatedAt": "2027-01-02T04:19:34.019248+00:00",
+      "sourceMode": "fallback_7d",
+      "sourceNoteCn": "当日严格窗口没有命中论文，已回退展示截止当日最近 7 天内最相关的 VLA / WAM 论文。",
+      "papers": [
+        {
+          "id": "2612.50474v1",
+          "title": "L$^2$WAM: Looped Latent World Action Models with Warm-Start Replanning for Manipulation",
+          "summary": "Action-chunking visuomotor policies achieve high manipulation accuracy by predicting multi-step trajectories; however, executing full chunks open-loop delays visual feedback when contacts slip, objects shift, or external disturbances occur. Frequent closed-loop replanning restores responsiveness, yet existing VLA and world action models (WAMs) rely on heavy multi-billion or video-diffusion backbones, omit future prediction at test time, or denoise every chunk from scratch. We present L$^2$WAM (Looped Latent World…",
+          "summaryCn": "这篇论文围绕 VLA / WAM 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：Action-chunking visuomotor policies achieve high manipulation accuracy by predicting multi-step trajectories; however, executing full chunks open-loop delays visual feedback when…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
+          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
+          "lane": "BOTH",
+          "link": "https://arxiv.org/abs/2612.50474v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.50474v1",
+          "published": "2026-12-31T13:30:45Z",
+          "updated": "2026-12-31T13:30:45Z",
+          "authors": [
+            "Jeong-Jung Kim",
+            "Dooyeol Koh",
+            "Changki Sung",
+            "Chang-Hyun Kim"
+          ],
+          "categories": [
+            "cs.RO"
+          ],
+          "heuristicScore": 131,
+          "llmTotalScore": null
+        },
+        {
+          "id": "2612.43411v1",
+          "title": "From VLA to WAM: Rethinking Hardware Architecture Design for Embodied AI",
+          "summary": "Embodied AI is emerging as a key enabler of intelligent systems that interact with the physical world. As embodied AI evolves from vision-language-action (VLA) models to world-action models (WAMs), an important architectural question arises: which hardware architecture could remain effective as these workloads evolve? In this paper, we characterize six VLAs and nine WAMs on two generations of mobile SoCs, Nvidia Jetson AGX Orin and Thor.",
+          "summaryCn": "这篇论文围绕 VLA / WAM 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：Embodied AI is emerging as a key enabler of intelligent systems that interact with the physical world. As embodied AI evolves from vision-language-action (VLA) models to world-act…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
+          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
+          "lane": "BOTH",
+          "link": "https://arxiv.org/abs/2612.43411v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.43411v1",
+          "published": "2026-12-27T09:56:14Z",
+          "updated": "2026-12-27T09:56:14Z",
+          "authors": [
+            "Zeyu Guo",
+            "He Zhu",
+            "Yihang Fu",
+            "Yilai Chen",
+            "Hao Lou",
+            "Zihan Liu",
+            "Anbang Wu",
+            "Han Zhao",
+            "Tianrui Ma",
+            "Yuhui Hao"
+          ],
+          "categories": [
+            "cs.LG"
+          ],
+          "heuristicScore": 124,
+          "llmTotalScore": null
+        },
+        {
+          "id": "2612.46224v1",
+          "title": "BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications",
+          "summary": "High task success rates alone do not guarantee that Physical AI systems are ready for real-world deployment. Practical applications also demand high-quality task execution, efficiency, cost-effectiveness, safety, stability, and continual learning. We introduce REAL (Real-World Physical AI Evaluation Arena & Leaderboard), a unified framework for diagnosing Physical AI capabilities.",
+          "summaryCn": "这篇论文围绕 VLA / WAM 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：High task success rates alone do not guarantee that Physical AI systems are ready for real-world deployment. Practical applications also demand high-quality task execution, effici…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
+          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
+          "lane": "BOTH",
+          "link": "https://arxiv.org/abs/2612.46224v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.46224v1",
+          "published": "2026-12-29T08:51:45Z",
+          "updated": "2026-12-29T08:51:45Z",
+          "authors": [
+            "Dahui Gao",
+            "Kewei Shi",
+            "Meishan Guo",
+            "Lu Liu",
+            "Ruonan Wu",
+            "Xiangrui Hou",
+            "Jiayi Zhou",
+            "Chaozhuo Li",
+            "Chenhao Yu",
+            "Yaodong Yang"
+          ],
+          "categories": [
+            "cs.RO",
+            "cs.AI"
+          ],
+          "heuristicScore": 117,
+          "llmTotalScore": null
+        },
+        {
+          "id": "2612.49308v1",
+          "title": "OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control",
+          "summary": "Latent action models (LAMs) infer actions from visual changes between video frames, enabling robot learning from unlabeled video. We introduce OpenLAM, a family of foundation models that learn a shared latent action space across embodiments. We pretrain OpenLAM on approximately 21,968 hours of egocentric human video, robot demonstrations, and simulated interactions without action labels.",
+          "summaryCn": "这篇论文围绕 VLA / WAM 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：Latent action models (LAMs) infer actions from visual changes between video frames, enabling robot learning from unlabeled video. We introduce OpenLAM, a family of foundation mode…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
+          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
+          "lane": "BOTH",
+          "link": "https://arxiv.org/abs/2612.49308v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.49308v1",
+          "published": "2026-12-30T20:15:43Z",
+          "updated": "2026-12-30T20:15:43Z",
+          "authors": [
+            "Zuojin Tang",
+            "Yunchuan Peng",
+            "Jingzhou You",
+            "Zeyu Guo",
+            "Yechi Liu",
+            "Renwen Cui",
+            "Siyi Lang",
+            "Feifan Luo",
+            "Haisen He",
+            "Tiancai Jiao"
+          ],
+          "categories": [
+            "cs.RO",
+            "cs.AI"
+          ],
+          "heuristicScore": 114,
+          "llmTotalScore": null
+        },
+        {
+          "id": "2612.51061v1",
+          "title": "Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms",
+          "summary": "Humans develop a mechanistic model of the physical world through interpretable theories, and improve them with data using the scientific method. Video world models also improve with data, but store their knowledge in weights rather than verifiable symbolic laws. How can a physics simulator, which expresses such laws in code, learn from data as well?",
+          "summaryCn": "这篇论文围绕 VLA / WAM 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：Humans develop a mechanistic model of the physical world through interpretable theories, and improve them with data using the scientific method. Video world models also improve wi…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
+          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
+          "lane": "BOTH",
+          "link": "https://arxiv.org/abs/2612.51061v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.51061v1",
+          "published": "2026-12-31T18:17:47Z",
+          "updated": "2026-12-31T18:17:47Z",
+          "authors": [
+            "Lunjun Zhang",
+            "Jimmy Ba"
+          ],
+          "categories": [
+            "cs.AI"
+          ],
+          "heuristicScore": 112,
+          "llmTotalScore": null
+        },
+        {
+          "id": "2612.49933v1",
+          "title": "KineBridge-WAM: Bridging 3D Scene Geometry with Robot Actions via Kinematic 3D Velocity for Occlusion-Robust World Action Models",
+          "summary": "For manipulation, World Action Models (WAMs) reuse video diffusion priors to predict scene evolution together with executable robot actions. Recent geometry-aware WAMs incorporate 3D cues to enrich scene representations, yet inferring appropriate robot actions from incomplete scene geometry remains challenging under occlusion. Forward kinematics grounds actions in a shared 3D space with depth observations, offering a physically grounded basis for bridging scene geometry with robot actions.",
+          "summaryCn": "这篇论文围绕 WAM 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：For manipulation, World Action Models (WAMs) reuse video diffusion priors to predict scene evolution together with executable robot actions. Recent geometry-aware WAMs incorporate…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
+          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
+          "lane": "WAM",
+          "link": "https://arxiv.org/abs/2612.49933v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.49933v1",
+          "published": "2026-12-31T07:03:15Z",
+          "updated": "2026-12-31T07:03:15Z",
+          "authors": [
+            "Chupeng Liu",
+            "Jialin Liu",
+            "Zijun Qiu",
+            "Yinchen Tian",
+            "Yantong Hao",
+            "Runkai Zhao",
+            "Weijian Xie",
+            "Donghui Shen",
+            "Zhichao Ye",
+            "Nan Wang"
+          ],
+          "categories": [
+            "cs.RO"
+          ],
+          "heuristicScore": 111,
+          "llmTotalScore": null
+        },
+        {
+          "id": "2612.48262v1",
+          "title": "CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment",
+          "summary": "Under limited bandwidth, remotely deployed Vision-Language-Action (VLA) models often require visual compression to meet runtime frequency demands, which inevitably degrades perception and manipulation performance. To address this issue, we propose a Compression-Robust VLA (CR-VLA) for remote deployment, enabling fast adaptation to varying compression levels while preserving task performance. Specifically, we design a two-stage compression adapter, consisting of Compression Prior Extraction (CPE) and Compression-Aw…",
+          "summaryCn": "这篇论文围绕 VLA 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：Under limited bandwidth, remotely deployed Vision-Language-Action (VLA) models often require visual compression to meet runtime frequency demands, which inevitably degrades percep…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
+          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
+          "lane": "VLA",
+          "link": "https://arxiv.org/abs/2612.48262v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.48262v1",
+          "published": "2026-12-30T11:25:45Z",
+          "updated": "2026-12-30T11:25:45Z",
+          "authors": [
+            "Chang Wu",
+            "Yuqi Zhu",
+            "Gang He",
+            "Jiahao Shi",
+            "Guancheng Quan",
+            "Kepeng Xu",
+            "Weiran Wang"
+          ],
+          "categories": [
+            "cs.RO"
+          ],
+          "heuristicScore": 110,
+          "llmTotalScore": null
+        },
+        {
+          "id": "2612.46225v1",
+          "title": "ED-WAM: Execution-Aware Adaptive Denoising for World Action Models",
+          "summary": "World action models generate action sequences through iterative denoising, but fixed inference budgets do not account for how the imminent actions evolve during refinement. We introduce ED-WAM, an execution-aware adaptive denoising method that accelerates Fast-WAM without retraining the base network. Within the actions scheduled before the next observation, ED-WAM compares end-effector geometry, gripper commands, and action phases across recent predictions.",
+          "summaryCn": "这篇论文围绕 WAM 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：World action models generate action sequences through iterative denoising, but fixed inference budgets do not account for how the imminent actions evolve during refinement. We int…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
+          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
+          "lane": "WAM",
+          "link": "https://arxiv.org/abs/2612.46225v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.46225v1",
+          "published": "2026-12-29T08:51:58Z",
+          "updated": "2026-12-29T08:51:58Z",
+          "authors": [
+            "Hongbo Gao",
+            "Sifan Zhou",
+            "Ao Li",
+            "Yicheng Tang",
+            "Yumeng Ji",
+            "Zefan Feng",
+            "Yang Jianing",
+            "Chenyang Ma",
+            "Hanbin Zhao",
+            "Zhi Tao"
+          ],
+          "categories": [
+            "cs.RO"
+          ],
+          "heuristicScore": 108,
+          "llmTotalScore": null
+        },
+        {
+          "id": "2612.47436v1",
+          "title": "Do Successful World Model Rollouts Survive Action Replay? A Paired Analysis of Vision-Language-Action Policies in LIBERO",
+          "summary": "When a world model depicts successful task completion, will the recorded actions succeed if replayed from the same initial state? We evaluate 4,500 action sequences selected by a vision-language-action policy under visual feedback from WoVR. We replay each sequence in LIBERO and independently evaluate the same policy with simulator feedback.",
+          "summaryCn": "这篇论文围绕 VLA / WAM 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：When a world model depicts successful task completion, will the recorded actions succeed if replayed from the same initial state? We evaluate 4,500 action sequences selected by a…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
+          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
+          "lane": "BOTH",
+          "link": "https://arxiv.org/abs/2612.47436v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.47436v1",
+          "published": "2026-12-29T22:43:52Z",
+          "updated": "2026-12-29T22:43:52Z",
+          "authors": [
+            "Bojun Long",
+            "Zonghao Yan",
+            "Xuanlu Zhao",
+            "Zhonghao Sun",
+            "Hanbo Ma",
+            "Liuhaichen Yang",
+            "Ningwei Bai",
+            "Zezhi Tang"
+          ],
+          "categories": [
+            "cs.RO",
+            "cs.AI",
+            "cs.LG"
+          ],
+          "heuristicScore": 99,
+          "llmTotalScore": null
+        },
+        {
+          "id": "2612.48619v1",
+          "title": "Prediction Error Is Not Change: What Teaches a World Model to Notice That the World Changed",
+          "summary": "World models are often read through their surprise: an observation they failed to predict is taken as news about the world. A robot returning to a room needs exactly this news, but a moved object and a change of daylight, dust or exposure surprise a world model alike. Prediction error says that something is different, not that the world changed.",
+          "summaryCn": "这篇论文围绕 WAM 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：World models are often read through their surprise: an observation they failed to predict is taken as news about the world. A robot returning to a room needs exactly this news, bu…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
+          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
+          "lane": "WAM",
+          "link": "https://arxiv.org/abs/2612.48619v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.48619v1",
+          "published": "2026-12-30T15:15:32Z",
+          "updated": "2026-12-30T15:15:32Z",
+          "authors": [
+            "Shubh Garg",
+            "Divyansh Pandey",
+            "Kapil Wanaskar",
+            "Aman Chadha",
+            "Vinija Jain",
+            "Gaytri Jena",
+            "Amit Sheth"
+          ],
+          "categories": [
+            "cs.RO",
+            "cs.CV",
+            "cs.LG"
+          ],
+          "heuristicScore": 96,
+          "llmTotalScore": null
+        },
+        {
+          "id": "2612.48085v1",
+          "title": "WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model",
+          "summary": "Scaling generalist world action models (WAMs) has outgrown robot teleoperation alone, making public human, handheld, and robotic videos a compelling foundation. Yet weaving them faces moving head versus fixed robot cameras, unstructured narrations and articulated hands versus grippers and heterogeneous actions, and future-video latency before acting. We present WeaveWAM, a ~31B causal WAM pre-trained and mid-trained exclusively on publicly available open-source and open-access data, coupling a sparse video backbon…",
+          "summaryCn": "这篇论文围绕 WAM 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：Scaling generalist world action models (WAMs) has outgrown robot teleoperation alone, making public human, handheld, and robotic videos a compelling foundation. Yet weaving them f…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
+          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
+          "lane": "WAM",
+          "link": "https://arxiv.org/abs/2612.48085v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.48085v1",
+          "published": "2026-12-30T09:27:23Z",
+          "updated": "2026-12-30T09:27:23Z",
+          "authors": [
+            "Guanjie Chen",
+            "Runjia Qian",
+            "Zile Wang",
+            "Kai Zou",
+            "Jiaxing Li",
+            "Fan Wu",
+            "Yuhan Zhou",
+            "Boyi Jiang",
+            "Yunyi Li",
+            "Yuzhong Wu"
+          ],
+          "categories": [
+            "cs.RO",
+            "cs.AI",
+            "cs.CV"
+          ],
+          "heuristicScore": 88,
+          "llmTotalScore": null
+        },
+        {
+          "id": "2612.45130v2",
+          "title": "S$^2$Ctrl: Speculative Steering for Non-Blocking VLA Control",
+          "summary": "General-purpose vision-language models (VLMs) offer strong semantic understanding and reasoning, yet their high inference latency and potential for harmful interventions limit their deployment in real-time robot control. We introduce S$^2$Ctrl, a speculative steering framework for non-blocking vision-language-action (VLA) control. While the VLA continuously executes actions, S$^2$Ctrl employs an independent VLM for asynchronous lookahead reasoning and a lightweight Cross-Temporal Semantic Alignment (CTSA) module t…",
+          "summaryCn": "这篇论文围绕 VLA 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：General-purpose vision-language models (VLMs) offer strong semantic understanding and reasoning, yet their high inference latency and potential for harmful interventions limit the…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
+          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
+          "lane": "VLA",
+          "link": "https://arxiv.org/abs/2612.45130v2",
+          "pdfLink": "https://arxiv.org/pdf/2612.45130v2",
+          "published": "2026-12-28T16:42:32Z",
+          "updated": "2026-12-30T15:08:12Z",
+          "authors": [
+            "Chujie Wang",
+            "Yuhao Pan",
+            "Sibo He",
+            "Zien Wang",
+            "Wenchao Xu",
+            "Xi Chen",
+            "Chu He"
+          ],
+          "categories": [
+            "cs.RO",
+            "cs.CV"
+          ],
+          "heuristicScore": 86,
+          "llmTotalScore": null
+        },
+        {
+          "id": "2612.50583v1",
+          "title": "SnakeVLA: A Vision-Language-Action Model for Snake Robots",
+          "summary": "Vision-Language-Action (VLA) models for wheeled, legged and aerial robots generally assume a base that carries the camera and follows a velocity command. Snake robots, which can enter narrow spaces in collapsed buildings, have no such base, and their joints swing the camera during locomotion. In this paper, we present SnakeVLA, the first VLA model for snake robots.",
+          "summaryCn": "这篇论文围绕 VLA 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：Vision-Language-Action (VLA) models for wheeled, legged and aerial robots generally assume a base that carries the camera and follows a velocity command. Snake robots, which can e…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
+          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
+          "lane": "VLA",
+          "link": "https://arxiv.org/abs/2612.50583v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.50583v1",
+          "published": "2026-12-31T14:28:45Z",
+          "updated": "2026-12-31T14:28:45Z",
+          "authors": [
+            "Yongdong Wang",
+            "Yuya Shimizu",
+            "Yusheng Wang",
+            "Jiaxu Wu",
+            "Tetsushi Kamegawa",
+            "Yuichiro Toda",
+            "Wei Wu",
+            "Shengbo Eben Li",
+            "Hajime Asama",
+            "Atsushi Yamashita"
+          ],
+          "categories": [
+            "cs.RO",
+            "cs.CV"
+          ],
+          "heuristicScore": 85,
+          "llmTotalScore": null
+        },
+        {
+          "id": "2612.44619v1",
+          "title": "Inverse Forcing for World Action Modeling",
+          "summary": "World Action Models (WAMs) unify visual prediction and robotic control by jointly modeling future observations and actions. However, accurate forward prediction can rely on statistical patterns in demonstrations that are sufficient to reproduce familiar trajectories without capturing the physical processes underlying the observed changes. We introduce Inverse Forcing (IF), a simple and broadly applicable training principle that promotes representations grounded in real-world dynamics.",
+          "summaryCn": "这篇论文围绕 WAM 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：World Action Models (WAMs) unify visual prediction and robotic control by jointly modeling future observations and actions. However, accurate forward prediction can rely on statis…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
+          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
+          "lane": "WAM",
+          "link": "https://arxiv.org/abs/2612.44619v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.44619v1",
+          "published": "2026-12-28T10:38:57Z",
+          "updated": "2026-12-28T10:38:57Z",
+          "authors": [
+            "Lihong Lin",
+            "Kaining Ying",
+            "Guanglu Wan",
+            "Jie Hu",
+            "Henghui Ding"
+          ],
+          "categories": [
+            "cs.RO",
+            "cs.AI",
+            "cs.CV"
+          ],
+          "heuristicScore": 85,
+          "llmTotalScore": null
+        },
+        {
+          "id": "2612.46774v1",
+          "title": "Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations",
+          "summary": "Self-training from verifiable outcome rewards has substantially improved the reasoning capabilities of large language models, yet directly applying this paradigm to recursive self-improvement (RSI) of generalist Vision-Language-Action (VLA) policies often induces performance degradation and skill forgetting. We trace this collapse to two coupled mechanisms: binary outcomes confound valid prefixes with post-divergence errors, driving prefix erosion under clipped outcome-broadcast RL; meanwhile, self-collected wins…",
+          "summaryCn": "这篇论文围绕 VLA 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：Self-training from verifiable outcome rewards has substantially improved the reasoning capabilities of large language models, yet directly applying this paradigm to recursive self…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
+          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
+          "lane": "VLA",
+          "link": "https://arxiv.org/abs/2612.46774v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.46774v1",
+          "published": "2026-12-29T15:13:22Z",
+          "updated": "2026-12-29T15:13:22Z",
+          "authors": [
+            "Mingxi Jiang",
+            "Zikang Chen",
+            "Xinran Yu",
+            "Yasutaka Narazaki",
+            "Ziying Song"
+          ],
+          "categories": [
+            "cs.RO",
+            "cs.AI",
+            "cs.LG"
+          ],
+          "heuristicScore": 84,
+          "llmTotalScore": null
+        },
+        {
+          "id": "2612.47872v1",
+          "title": "BasisMerge: Continual Merging of Vision-Language-Action Policies with Protected Singular Subspaces",
+          "summary": "Merging multi-task vision-language-action (VLA) policies adapted from a common base lets a robot acquire new skills without jointly retraining its backbone on earlier demonstrations. Under a fixed rank budget, however, each new update can displace directions that earlier policies rely on. Even when a direction is preserved, the shared backbone's response along it may already differ from the response an earlier action head was trained to use.",
+          "summaryCn": "这篇论文围绕 VLA 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：Merging multi-task vision-language-action (VLA) policies adapted from a common base lets a robot acquire new skills without jointly retraining its backbone on earlier demonstratio…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
+          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
+          "lane": "VLA",
+          "link": "https://arxiv.org/abs/2612.47872v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.47872v1",
+          "published": "2026-12-30T06:45:13Z",
+          "updated": "2026-12-30T06:45:13Z",
+          "authors": [
+            "Weidong Wang",
+            "Yifan Han",
+            "Ruojiang Bai",
+            "Lu Yin",
+            "Hanqing Wang",
+            "Weiyu Guo",
+            "Qianyi Cai",
+            "Keyu Zhu",
+            "Weiqing Shen",
+            "Wenzhao Lian"
+          ],
+          "categories": [
+            "cs.RO",
+            "cs.LG"
+          ],
+          "heuristicScore": 82,
+          "llmTotalScore": null
+        },
+        {
+          "id": "2612.46521v1",
+          "title": "DuoFrame: Steering Vision-Language-Action Models Towards Robust Spatial Grounding",
+          "summary": "Vision-Language-Action (VLA) models offer flexible robotic manipulation, yet struggle with altered or missing spatial cues including viewpoint shifts and occlusions. Existing approaches based on visual augmentation or 3D-aware representation learning require policy adaptation, whereas observation reconstruction depends on reliable image synthesis. Our key insight is that object-level spatial relationships can provide an independent basis for motion steering, complementing the visuomotor capabilities of VLAs.",
+          "summaryCn": "这篇论文围绕 VLA 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：Vision-Language-Action (VLA) models offer flexible robotic manipulation, yet struggle with altered or missing spatial cues including viewpoint shifts and occlusions. Existing appr…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
+          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
+          "lane": "VLA",
+          "link": "https://arxiv.org/abs/2612.46521v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.46521v1",
+          "published": "2026-12-29T12:49:16Z",
+          "updated": "2026-12-29T12:49:16Z",
+          "authors": [
+            "Yanyan Zhang",
+            "Xinpeng Li",
+            "Wang Yang",
+            "Chaoda Song",
+            "Shouren Wang",
+            "Mohsen Hariri",
+            "Debargha Ganguly",
+            "Kai Ye",
+            "Vipin Chaudhary",
+            "Yu Yin"
+          ],
+          "categories": [
+            "cs.RO",
+            "cs.CV"
+          ],
+          "heuristicScore": 82,
+          "llmTotalScore": null
+        },
+        {
+          "id": "2612.44465v1",
+          "title": "CAPO: Real-World Reinforcement Learning for VLA via Corrective Adjoint Policy Optimization",
+          "summary": "Human-in-the-Loop Reinforcement Learning (HiL-RL) offers a practical route for adapting Vision-Language-Action (VLA) models through real-world interaction guided by human interventions. Yet effectively leveraging these interventions remains challenging, their corrective signals must first support informative value learning and then be translated into effective updates of the VLA's multi-step flow policy. To address these challenges, we propose Corrective Adjoint Policy Optimization (CAPO), a real-world RL framewor…",
+          "summaryCn": "这篇论文围绕 VLA 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：Human-in-the-Loop Reinforcement Learning (HiL-RL) offers a practical route for adapting Vision-Language-Action (VLA) models through real-world interaction guided by human interven…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
+          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
+          "lane": "VLA",
+          "link": "https://arxiv.org/abs/2612.44465v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.44465v1",
+          "published": "2026-12-28T08:23:53Z",
+          "updated": "2026-12-28T08:23:53Z",
+          "authors": [
+            "Guojin Zhong",
+            "Weiyao Zhang",
+            "Xingyao Lin",
+            "Tianyi Lu",
+            "Shengqi Xu",
+            "Ziyi Ye",
+            "Zuxuan Wu",
+            "Yu-Gang Jiang"
+          ],
+          "categories": [
+            "cs.RO"
+          ],
+          "heuristicScore": 82,
+          "llmTotalScore": null
+        },
+        {
+          "id": "2612.50662v1",
+          "title": "StateKV: Visibility-Aware KV Cache Management for Vision-Language-Action Policies",
+          "summary": "We study bounded visual memory for history-dependent Vision-Language-Action (VLA) manipulation in simulation on RoboMME. On RoboMME, the released uniform frame-sampling baseline (FrameSamp+Modul) retained a relevant evidence frame in 356 of 388 test failures outside InsertPeg, yet still chose the wrong object in 277 of 278 validation failures across eight selection tasks and dropped from 65.7% to 20.6% under a 300-step static wait. We propose StateKV, a visibility-aware key-value (KV) cache manager that bounds the…",
+          "summaryCn": "这篇论文围绕 VLA 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：We study bounded visual memory for history-dependent Vision-Language-Action (VLA) manipulation in simulation on RoboMME. On RoboMME, the released uniform frame-sampling baseline (…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
+          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
+          "lane": "VLA",
+          "link": "https://arxiv.org/abs/2612.50662v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.50662v1",
+          "published": "2026-12-31T15:09:33Z",
+          "updated": "2026-12-31T15:09:33Z",
+          "authors": [
+            "Xuji Zhang"
+          ],
+          "categories": [
+            "cs.RO"
+          ],
+          "heuristicScore": 81,
+          "llmTotalScore": null
+        },
+        {
+          "id": "2612.50536v1",
+          "title": "FlowTether: Online Policy Distillation for Flow-Matching Vision-Language-Action Models under Nested Drift",
+          "summary": "Online policy distillation transfers manipulation skills from large vision-language-action (VLA) teachers into compact students during interaction, yet flow-matching VLAs suffer from nested drift across two coupled clocks: local errors in the inner continuous-time denoising loop compound across multi-step integration and cascade through the outer physical control loop into state drift and stalled rollouts. We propose FlowTether, an online policy distillation framework that pairs dual-scale continuous supervision w…",
+          "summaryCn": "这篇论文围绕 VLA 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：Online policy distillation transfers manipulation skills from large vision-language-action (VLA) teachers into compact students during interaction, yet flow-matching VLAs suffer f…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
+          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
+          "lane": "VLA",
+          "link": "https://arxiv.org/abs/2612.50536v1",
+          "pdfLink": "https://arxiv.org/pdf/2612.50536v1",
+          "published": "2026-12-31T14:04:55Z",
+          "updated": "2026-12-31T14:04:55Z",
+          "authors": [
+            "Jingliang Gu"
+          ],
+          "categories": [
+            "cs.RO"
+          ],
+          "heuristicScore": 81,
+          "llmTotalScore": null
+        }
+      ]
+    },
     {
       "dateKey": "20270101",
       "dateLabel": "2027-01-01",
@@ -29924,381 +30474,6 @@ window.PAPERS_SITE_DATA = {
             "cs.AI"
           ],
           "heuristicScore": 52,
-          "llmTotalScore": null
-        }
-      ]
-    },
-    {
-      "dateKey": "20261103",
-      "dateLabel": "2026-11-03",
-      "generatedAt": "2026-11-03T06:11:05.280199+00:00",
-      "sourceMode": "strict",
-      "sourceNoteCn": "严格窗口：使用前一天 08:00 到当天 08:00 的 VLA / WAM 论文。",
-      "papers": [
-        {
-          "id": "2611.03103v1",
-          "title": "VLALagBench: Understanding When and Why VLA Inference Latency Matters",
-          "summary": "Vision-language-action (VLA) models offer a promising path toward general-purpose robot manipulation. While inference latency can affect task success in a constantly evolving physical world, the relationship between latency and task success rate remains poorly understood. In this paper, we introduce VLALagBench, a comprehensive benchmark for studying VLA inference latency sensitivity across task types, object speeds, execution modes (synchronous and asynchronous), and VLA policies.",
-          "summaryCn": "这篇论文围绕 VLA 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：Vision-language-action (VLA) models offer a promising path toward general-purpose robot manipulation. While inference latency can affect task success in a constantly evolving phys…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
-          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
-          "lane": "VLA",
-          "link": "https://arxiv.org/abs/2611.03103v1",
-          "pdfLink": "https://arxiv.org/pdf/2611.03103v1",
-          "published": "2026-11-02T13:18:36Z",
-          "updated": "2026-11-02T13:18:36Z",
-          "authors": [
-            "Qi Wen",
-            "Borui Xu",
-            "Hussein Amro",
-            "Hongshi Tan",
-            "Hanmin Lin",
-            "Chaoyi Ruan",
-            "Shanghao Liu",
-            "Gang Yang",
-            "Yuejiang Liu",
-            "Jiafei Duan"
-          ],
-          "categories": [
-            "cs.RO"
-          ],
-          "heuristicScore": 88,
-          "llmTotalScore": null
-        },
-        {
-          "id": "2611.02777v1",
-          "title": "Beyond Policy Patches: Distilling RL Specialists into Vision-Language-Action Policies",
-          "summary": "Vision-language-action (VLA) policies can handle noncritical stages of long-horizon manipulation yet fail during short precision-critical phases. Lightweight reinforcement learning (RL) specialists can address these failures without directly applying RL to the full VLA, but retain auxiliary controllers and switching mechanisms at deployment. We study how to transfer their capabilities into a single flow-matching VLA.",
-          "summaryCn": "这篇论文围绕 VLA 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：Vision-language-action (VLA) policies can handle noncritical stages of long-horizon manipulation yet fail during short precision-critical phases. Lightweight reinforcement learnin…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
-          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
-          "lane": "VLA",
-          "link": "https://arxiv.org/abs/2611.02777v1",
-          "pdfLink": "https://arxiv.org/pdf/2611.02777v1",
-          "published": "2026-11-02T08:53:49Z",
-          "updated": "2026-11-02T08:53:49Z",
-          "authors": [
-            "Zhennan Jiang",
-            "Tingying Xie",
-            "Shilong Ji",
-            "Shu'ang Yu",
-            "Tianxing Zhou",
-            "Yuhui Chen",
-            "Jiahuan Gao",
-            "Kaizhi Xie",
-            "Yuanfan Xu",
-            "Feng Gao"
-          ],
-          "categories": [
-            "cs.RO"
-          ],
-          "heuristicScore": 83,
-          "llmTotalScore": null
-        },
-        {
-          "id": "2611.02497v1",
-          "title": "RoboColosseum: Evaluating Physical Intelligence at Scale In-The-Wild",
-          "summary": "General-purpose robot policies must work across robots, tasks, and environments, yet the variation that makes physical trials informative also makes them difficult to reproduce. We introduce RoboColosseum, a distributed evaluation framework that combines unified policy serving and standardized protocols across a network of locally operated robots in diverse environments. Our initial study evaluates five vision-language-action (VLA) policies and three frontier AI agents across four embodiments (SO-101, Franka, Bima…",
-          "summaryCn": "这篇论文围绕 VLA 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：General-purpose robot policies must work across robots, tasks, and environments, yet the variation that makes physical trials informative also makes them difficult to reproduce. W…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
-          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
-          "lane": "VLA",
-          "link": "https://arxiv.org/abs/2611.02497v1",
-          "pdfLink": "https://arxiv.org/pdf/2611.02497v1",
-          "published": "2026-11-02T04:16:47Z",
-          "updated": "2026-11-02T04:16:47Z",
-          "authors": [
-            "Tan Sang Nguyen",
-            "Yi Ru Wang",
-            "Shailesh Shailesh",
-            "Gang Yang",
-            "Jiamo Hu",
-            "Jianuo Jiang",
-            "Haoquan Fang",
-            "Zhongzheng Ren",
-            "Zhongyi Luo",
-            "Ian Chong"
-          ],
-          "categories": [
-            "cs.RO",
-            "cs.AI"
-          ],
-          "heuristicScore": 60,
-          "llmTotalScore": null
-        },
-        {
-          "id": "2611.02660v1",
-          "title": "HeLM: Hierarchical Explicit Language Memory for Non-Markovian Manipulation",
-          "summary": "Recent advances in Vision-Language-Action (VLA) models have enabled fine manipulation capabilities, yet performing tasks that require working memory remains a key challenge. Most existing VLA architectures operate under a Markovian assumption, mapping only the current observation to an action, which leads to failure in non-Markovian environments. Inspired by the human 'inner monologue', we propose Hierarchical Explicit Language Memory (HeLM), a hierarchical VLA framework that maintains task-relevant history in exp…",
-          "summaryCn": "这篇论文围绕 VLA 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：Recent advances in Vision-Language-Action (VLA) models have enabled fine manipulation capabilities, yet performing tasks that require working memory remains a key challenge. Most…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
-          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
-          "lane": "VLA",
-          "link": "https://arxiv.org/abs/2611.02660v1",
-          "pdfLink": "https://arxiv.org/pdf/2611.02660v1",
-          "published": "2026-11-02T07:20:12Z",
-          "updated": "2026-11-02T07:20:12Z",
-          "authors": [
-            "Gyeonghun Kim",
-            "Donghoon Kim",
-            "Minsoo Choi",
-            "Suyun Lee"
-          ],
-          "categories": [
-            "cs.RO"
-          ],
-          "heuristicScore": 58,
-          "llmTotalScore": null
-        },
-        {
-          "id": "2611.02600v1",
-          "title": "W2A: Distilling World Priors into Action Models for Real-Time Robotic Control",
-          "summary": "World Action Models (WAMs) have recently shown great promise in robotic control, benefiting from the future imagination capability of large-scale pretrained video models. However, most existing WAMs require explicitly imagining future states at test time, incurring substantial computational overhead and latency that make them unsuitable for real-time robotic control. In this paper, we propose W2A, a two-stage distillation framework for real-time robotic manipulation that distills intermediate denoising representat…",
-          "summaryCn": "这篇论文围绕 WAM 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：World Action Models (WAMs) have recently shown great promise in robotic control, benefiting from the future imagination capability of large-scale pretrained video models. However,…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
-          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
-          "lane": "WAM",
-          "link": "https://arxiv.org/abs/2611.02600v1",
-          "pdfLink": "https://arxiv.org/pdf/2611.02600v1",
-          "published": "2026-11-02T06:25:24Z",
-          "updated": "2026-11-02T06:25:24Z",
-          "authors": [
-            "Xiaopeng Zhang",
-            "Yongjin Mu",
-            "Yueyang Weng",
-            "Chengzhi Zhao",
-            "Yanjie Li"
-          ],
-          "categories": [
-            "cs.RO"
-          ],
-          "heuristicScore": 58,
-          "llmTotalScore": null
-        },
-        {
-          "id": "2611.02341v1",
-          "title": "AgiWorld: An Agentic Video World Model for Building Persistent Worlds",
-          "summary": "Recent interactive video world models generate visually compelling videos from a single image, following user-provided camera motion and text prompts. However, such low-level control demands substantial user effort to realize a high-level intent, and the generated world struggles to remain persistent as the exploration proceeds. In this work, we present AgiWorld, an agentic video world model that explores and builds a persistent world from a single image and a free-form instruction.",
-          "summaryCn": "这篇论文围绕 WAM 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：Recent interactive video world models generate visually compelling videos from a single image, following user-provided camera motion and text prompts. However, such low-level cont…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
-          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
-          "lane": "WAM",
-          "link": "https://arxiv.org/abs/2611.02341v1",
-          "pdfLink": "https://arxiv.org/pdf/2611.02341v1",
-          "published": "2026-11-02T00:39:40Z",
-          "updated": "2026-11-02T00:39:40Z",
-          "authors": [
-            "Shaoheng Fang",
-            "Yiqun Mei",
-            "Hanwen Jiang",
-            "Xin Sun",
-            "Haitian Zheng",
-            "Hao Tan",
-            "Kalyan Sunkavalli",
-            "Georgios Pavlakos",
-            "Qixing Huang",
-            "Yiwei Hu"
-          ],
-          "categories": [
-            "cs.CV",
-            "cs.AI"
-          ],
-          "heuristicScore": 56,
-          "llmTotalScore": null
-        },
-        {
-          "id": "2611.02699v1",
-          "title": "Right Ranking, Wrong Scale: Reproducing the Robotic World Model's Dynamics Model and Testing the Uncertainty of Its Follow-up",
-          "summary": "We reimplement the dynamics model of the Robotic World Model (RWM) and test the uncertainty estimate that its follow-up, RWM-U, uses to penalize reward in offline policy optimization. Our implementation matches the released model's gradients. On held-out data, training on the model's own rollouts beats one-step training at the preregistered long horizon for all ten episodes, but loses on short one-step windows.",
-          "summaryCn": "这篇论文围绕 WAM 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：We reimplement the dynamics model of the Robotic World Model (RWM) and test the uncertainty estimate that its follow-up, RWM-U, uses to penalize reward in offline policy optimizat…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
-          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
-          "lane": "WAM",
-          "link": "https://arxiv.org/abs/2611.02699v1",
-          "pdfLink": "https://arxiv.org/pdf/2611.02699v1",
-          "published": "2026-11-02T07:52:09Z",
-          "updated": "2026-11-02T07:52:09Z",
-          "authors": [
-            "Joyjeet Singh"
-          ],
-          "categories": [
-            "cs.RO",
-            "cs.LG"
-          ],
-          "heuristicScore": 55,
-          "llmTotalScore": null
-        },
-        {
-          "id": "2611.02690v1",
-          "title": "Human-Oriented World Model",
-          "summary": "Supporting a person over repeated interactions requires interpreting their current state in context and anticipating its subsequent evolution. We formulate the \\emph{Human-Oriented World Model} (HOWM) as a conceptual framework centered on task-relevant human states and their evolution. HOWM connects current observations and individual history with environmental and social context to organize continuing state estimation, personalized dynamics prediction, and action support.",
-          "summaryCn": "这篇论文围绕 WAM 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：Supporting a person over repeated interactions requires interpreting their current state in context and anticipating its subsequent evolution. We formulate the \\emph{Human-Oriente…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
-          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
-          "lane": "WAM",
-          "link": "https://arxiv.org/abs/2611.02690v1",
-          "pdfLink": "https://arxiv.org/pdf/2611.02690v1",
-          "published": "2026-11-02T07:40:04Z",
-          "updated": "2026-11-02T07:40:04Z",
-          "authors": [
-            "Saihui Hou",
-            "Zengyun Mou",
-            "Chunshui Cao",
-            "Yongzhen Huang"
-          ],
-          "categories": [
-            "cs.AI",
-            "cs.CV",
-            "cs.LG"
-          ],
-          "heuristicScore": 55,
-          "llmTotalScore": null
-        },
-        {
-          "id": "2611.02782v1",
-          "title": "History Forcing: Distilling History-Dependent Continuations for Long-Horizon Video World Models",
-          "summary": "Few-step autoregressive video diffusion enables efficient generation, yet maintaining consistency over long rollouts remains challenging, especially when subjects or scenes reappear after going out of sight. Despite progress in fidelity and rollout robustness, existing distillation methods do not fully exploit richer historical information to constrain the student's current prediction. To address this gap, we introduce \\textbf{History Forcing}, a unified on-policy distillation framework that strengthens historical…",
-          "summaryCn": "这篇论文围绕 WAM 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：Few-step autoregressive video diffusion enables efficient generation, yet maintaining consistency over long rollouts remains challenging, especially when subjects or scenes reappe…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
-          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
-          "lane": "WAM",
-          "link": "https://arxiv.org/abs/2611.02782v1",
-          "pdfLink": "https://arxiv.org/pdf/2611.02782v1",
-          "published": "2026-11-02T09:00:31Z",
-          "updated": "2026-11-02T09:00:31Z",
-          "authors": [
-            "Hangyi Kuang",
-            "Chengzhi Wang",
-            "Yefei He",
-            "Weijie Wang",
-            "Yuke Zhao",
-            "Zhuokun Chen",
-            "Zisu Huang",
-            "Yifan Yang",
-            "Xiaoxuan He",
-            "Feng Chen"
-          ],
-          "categories": [
-            "cs.CV"
-          ],
-          "heuristicScore": 54,
-          "llmTotalScore": null
-        },
-        {
-          "id": "2611.02526v1",
-          "title": "INTERACT: Learning Interaction-Aware World Dynamics from Driving Videos for Autonomous Driving",
-          "summary": "Safe autonomous driving requires more than recognizing the current scene: the ego vehicle must anticipate how surrounding traffic participants will evolve under its own motion. However, existing end-to-end driving models typically encode scenes into dense visual or BEV features, leaving object-level interactions implicit. We propose (INTERACT INTERaction-aware Action-Conditioned Trajectory learning), a three-stage framework that learns a slot-based object-centric world model from unlabeled driving videos and trans…",
-          "summaryCn": "这篇论文围绕 WAM 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：Safe autonomous driving requires more than recognizing the current scene: the ego vehicle must anticipate how surrounding traffic participants will evolve under its own motion. Ho…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
-          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
-          "lane": "WAM",
-          "link": "https://arxiv.org/abs/2611.02526v1",
-          "pdfLink": "https://arxiv.org/pdf/2611.02526v1",
-          "published": "2026-11-02T04:55:48Z",
-          "updated": "2026-11-02T04:55:48Z",
-          "authors": [
-            "Zhan Chen",
-            "Songyan Zhang",
-            "Wenhui Huang",
-            "Zirui Li",
-            "Zhidong Wang",
-            "Qihang Huang",
-            "Shiyu Fang",
-            "Chen Lv"
-          ],
-          "categories": [
-            "cs.CV"
-          ],
-          "heuristicScore": 52,
-          "llmTotalScore": null
-        },
-        {
-          "id": "2611.02474v1",
-          "title": "Gnomon4D: Learning Where and When to Focus for Geometric Motion-Grounded World-Action Modeling",
-          "summary": "World-action models (WAMs) use video-generation priors to jointly predict future observations and robot actions. Yet RGB futures entangle physical state changes with appearance, while frame-wise depth and point maps lack temporal correspondence. Existing 4D approaches either keep motion implicit in visual features or translate predicted traces into actions through a separate interface.",
-          "summaryCn": "这篇论文围绕 VLA / WAM 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：World-action models (WAMs) use video-generation priors to jointly predict future observations and robot actions. Yet RGB futures entangle physical state changes with appearance, w…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
-          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
-          "lane": "BOTH",
-          "link": "https://arxiv.org/abs/2611.02474v1",
-          "pdfLink": "https://arxiv.org/pdf/2611.02474v1",
-          "published": "2026-11-02T03:45:07Z",
-          "updated": "2026-11-02T03:45:07Z",
-          "authors": [
-            "Lingwei Dang",
-            "Yan Zhou",
-            "Juntong Li",
-            "Zhenhao Zhang",
-            "Yiteng Chen",
-            "Xiaoqiang Liu",
-            "Liang An",
-            "Hongwen Zhang",
-            "Wei Min",
-            "Guoxin Zhang"
-          ],
-          "categories": [
-            "cs.CV"
-          ],
-          "heuristicScore": 52,
-          "llmTotalScore": null
-        },
-        {
-          "id": "2611.02807v1",
-          "title": "Creating Hybrid Interactive Narrative Systems with LLM: From Formal Description to Evaluation",
-          "summary": "Interactive narratives let users shape a story while an Experience Manager (EM) keeps it coherent, balancing player freedom against authorial control. Large Language Models now enable a new generation of hybrid EMs, which combine run-time generation from free-text input with symbolic narrative control. However, their heterogeneity makes them hard to compare: A manager's behaviour is generally tied to the unique and specific scenario in which it operates, and much of its decision-making takes place outside of any e…",
-          "summaryCn": "这篇论文围绕 WAM 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：Interactive narratives let users shape a story while an Experience Manager (EM) keeps it coherent, balancing player freedom against authorial control. Large Language Models now en…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
-          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
-          "lane": "WAM",
-          "link": "https://arxiv.org/abs/2611.02807v1",
-          "pdfLink": "https://arxiv.org/pdf/2611.02807v1",
-          "published": "2026-11-02T09:15:01Z",
-          "updated": "2026-11-02T09:15:01Z",
-          "authors": [
-            "Jules Clerc",
-            "Domitile Lourdeaux",
-            "Mohamed Sallak",
-            "Marc Ravaine"
-          ],
-          "categories": [
-            "cs.AI"
-          ],
-          "heuristicScore": 34,
-          "llmTotalScore": null
-        },
-        {
-          "id": "2611.02922v1",
-          "title": "An intelligent satellite must do nothing well",
-          "summary": "Autonomous inspection of a resident space object is usually posed as a contest between classical next-best-view planning and reinforcement learning. We argue that the choice of algorithm is the least informative of the design axes. An inspector spacecraft has no rest state: when it stops thrusting, orbital dynamics carry it along a natural trajectory that can be used to observe the target at no fuel cost.",
-          "summaryCn": "这篇论文围绕 WAM 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：Autonomous inspection of a resident space object is usually posed as a contest between classical next-best-view planning and reinforcement learning. We argue that the choice of al…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
-          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
-          "lane": "WAM",
-          "link": "https://arxiv.org/abs/2611.02922v1",
-          "pdfLink": "https://arxiv.org/pdf/2611.02922v1",
-          "published": "2026-11-02T10:52:06Z",
-          "updated": "2026-11-02T10:52:06Z",
-          "authors": [
-            "Fabrizio Pilone",
-            "Giordana Bucchioni"
-          ],
-          "categories": [
-            "cs.RO"
-          ],
-          "heuristicScore": 30,
-          "llmTotalScore": null
-        },
-        {
-          "id": "2611.02405v1",
-          "title": "MirrorComm: A Communication-Efficient Cooperative Perception Framework via Mirrored World Models",
-          "summary": "Cooperative perception (CP) requires substantial communication bandwidth to exchange sensing information among connected agents. A variety of compression techniques have been proposed to reduce transmission costs while retaining task-relevant information. However, most existing methods follow a frame-wise compression paradigm, overlooking temporal predictability and repeatedly transmitting information that could be inferred from historical context.",
-          "summaryCn": "这篇论文围绕 WAM 主线展开，问题设置与方法设计具有直接相关性。从摘要看，它的核心内容是：Cooperative perception (CP) requires substantial communication bandwidth to exchange sensing information among connected agents. A variety of compression techniques have been prop…。如果你关注该方向近期进展，这篇论文值得优先浏览原文。",
-          "reasonCn": "规则回退：标题和摘要多次命中 VLA / WAM 相关术语，因此被保留。",
-          "lane": "WAM",
-          "link": "https://arxiv.org/abs/2611.02405v1",
-          "pdfLink": "https://arxiv.org/pdf/2611.02405v1",
-          "published": "2026-11-02T02:27:14Z",
-          "updated": "2026-11-02T02:27:14Z",
-          "authors": [
-            "Shenghan Luo",
-            "Yin Xu",
-            "Cixiao Zhang",
-            "Yang Wang",
-            "Yujie Cao",
-            "Zhuoran Xiao",
-            "Wenjun Zhang"
-          ],
-          "categories": [
-            "cs.CV"
-          ],
-          "heuristicScore": 16,
           "llmTotalScore": null
         }
       ]
